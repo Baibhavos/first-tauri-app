@@ -1,0 +1,56 @@
+:root {
+  --bg-0: #eef2f0;
+  --bg-1: #e2ebe6;
+  --ink: #14201c;
+  --ink-muted: #4d5f57;
+  --panel: rgba(255, 255, 255, 0.72);
+  --panel-solid: #f7faf8;
+  --line: rgba(20, 32, 28, 0.12);
+  --accent: #1f6f5b;
+  --accent-soft: rgba(31, 111, 91, 0.12);
+  --danger: #a33b2b;
+  --shadow: 0 18px 40px rgba(20, 32, 28, 0.08);
+  --radius: 14px;
+  --font-sans: var(--font-outfit), "Segoe UI", sans-serif;
+  --font-display: var(--font-fraunces), Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #d7ebe2 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #dfe7f2 0%, transparent 50%),
+    linear-gradient(180deg, var(--bg-0), var(--bg-1));
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 32, 28, 0.18);
+  border-radius: 999px;
+}
+
+/* Hide Next.js dev overlay badge in local screenshots / demos */
+nextjs-portal,
+[data-next-badge-root] {
+  display: none !important;
+}
